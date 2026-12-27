@@ -1,0 +1,18 @@
+# Datasets / training outputs / caches
+runs/
+data/
+split/
+my_training_data/
+*.cache
+*.zip
+*.pt
+*.onnx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# OS
+.DS_Store
